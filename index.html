@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Navbar</title>
+</head>
+<body class="bg-gray-50">
+
+  <nav class="bg-white border-b border-gray-200 px-6 py-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      
+      <a href="#" class="flex items-center space-x-2">
+        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-lg">
+          A
+        </div>
+        <span class="text-xl font-bold text-gray-900">ENG ABDIMAJID</span>
+      </a>
+
+      <ul class="hidden md:flex items-center space-x-8 text-gray-600 font-medium">
+        <li><a href="#" class="text-blue-600 font-semibold">Home</a></li>
+        <li><a href="#" class="hover:text-blue-600 transition">About</a></li>
+        <li><a href="#" class="hover:text-blue-600 transition">Services</a></li>
+        <li><a href="#" class="hover:text-blue-600 transition">Portfolio</a></li>
+        <li><a href="#" class="hover:text-blue-600 transition">Contact</a></li>
+      </ul>
+
+      <button class="md:hidden text-gray-600 hover:text-gray-900 focus:outline-none" aria-label="Open Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+    </div>
+  </nav>
+
+</body>
+</html>
